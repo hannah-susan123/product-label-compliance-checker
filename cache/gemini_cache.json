@@ -1,0 +1,288 @@
+{
+  "label:6c6c7c9cfe14b5164bd5ad630af62f10372a3cfe691fd361c1a8c320da1d9a39": {
+    "sku": "FOOD-001",
+    "product_name": "Sunvale Date & Almond Bars",
+    "category": "food",
+    "net_quantity": "200 g",
+    "manufacturer_name": "Sunvale Foods LLC",
+    "manufacturer_address": "12 Orchard Road, Larnaca, Cyprus",
+    "country_of_origin": "Cyprus",
+    "production_date": "01/09/2026",
+    "expiry_date": "01/09/2027",
+    "batch_number": "L2609A",
+    "ingredients": "Dates (60%), almonds (25%), oats, honey",
+    "warnings": null,
+    "languages": [
+      "en",
+      "ar"
+    ],
+    "key_text_english": "Sunvale Date & Almond Bars\nNet quantity: 200 g"
+  },
+  "label:d021f898922f7790e2b39e9f66a98a9a8d0be07e7b65c53ab5d447cc0abca192": {
+    "sku": "FOOD-002",
+    "product_name": "Oasis Wildflower Honey",
+    "category": "food",
+    "net_quantity": "500 g",
+    "manufacturer_name": "Sunvale Foods LLC",
+    "manufacturer_address": "12 Orchard Road, Larnaca, Cyprus",
+    "country_of_origin": "Cyprus",
+    "production_date": "15/08/2026",
+    "expiry_date": null,
+    "batch_number": "HN0815",
+    "ingredients": "100% wildflower honey",
+    "warnings": "Not suitable for infants under 12 months",
+    "languages": [
+      "en",
+      "ar"
+    ],
+    "key_text_english": "Oasis Wildflower Honey\nNet quantity: 500 g\nNot suitable for infants under 12 months"
+  },
+  "label:75a65a5b1d2eb318850df4330a52af361fcf548340f4f2313d9dfaef7f7b1a4c": {
+    "sku": "FOOD-003",
+    "product_name": "Crispy Lentil Chips Sea Salt",
+    "category": "food",
+    "net_quantity": "150 g",
+    "manufacturer_name": "Sunvale Foods LLC",
+    "manufacturer_address": "12 Orchard Road, Larnaca, Cyprus",
+    "country_of_origin": "Cyprus",
+    "production_date": "20/10/2026",
+    "expiry_date": "20/04/2027",
+    "batch_number": "LC2010",
+    "ingredients": "Lentil flour (70%), sunflower oil, sea salt",
+    "warnings": null,
+    "languages": [
+      "en"
+    ],
+    "key_text_english": "Crispy Lentil Chips Sea Salt\nNet quantity: 150 g"
+  },
+  "translate:ec9354e7fc10773ffa420c1d2e6db41806e108198305ecd5f9112de91c2cb376": "رقائق العدس المقرمشة بملح البحر\nالوزن الصافي: 150 غ",
+  "label:76f69d8a8429e316a03ddabe8c9d928fc7369f3d306a2683b7ad833ddcee19a9": {
+    "sku": "FOOD-004",
+    "product_name": "Golden Chamomile Tea",
+    "category": "food",
+    "net_quantity": "200 g",
+    "manufacturer_name": "Sunvale Foods LLC",
+    "manufacturer_address": "12 Orchard Road, Larnaca, Cyprus",
+    "country_of_origin": "Cyprus",
+    "production_date": "05/07/2026",
+    "expiry_date": "05/07/2028",
+    "batch_number": "GT0705",
+    "ingredients": "Chamomile flowers (100%)",
+    "warnings": null,
+    "languages": [
+      "en",
+      "ar"
+    ],
+    "key_text_english": "Golden Chamomile Tea\nNet quantity: 200 g"
+  },
+  "label:16f83781f605b2b6cd55c25c7a6421bee4be524cfc5796b513a10512e46c43a0": {
+    "sku": "COS-001",
+    "product_name": "Aloe Soft Hand Cream",
+    "category": "cosmetics",
+    "net_quantity": "75 ml",
+    "manufacturer_name": "Petalcraft Cosmetics Ltd",
+    "manufacturer_address": "88 Meadow Lane, Porto, Portugal",
+    "country_of_origin": "Portugal",
+    "production_date": "10/06/2026",
+    "expiry_date": "10/06/2028",
+    "batch_number": null,
+    "ingredients": "Aqua, aloe barbadensis leaf juice, glycerin, cetearyl alcohol",
+    "warnings": "For external use only. Avoid contact with eyes.",
+    "languages": [
+      "en",
+      "ar"
+    ],
+    "key_text_english": "Aloe Soft Hand Cream\nNet quantity: 75 ml\nFor external use only. Avoid contact with eyes."
+  },
+  "label:f29fd186b74b1acd43e816f110b26fcbc03b8167863cd54c6a893a2e90f2bd9a": {
+    "sku": "COS-002",
+    "product_name": "Citrus Burst Shampoo",
+    "category": "cosmetics",
+    "net_quantity": "250 ml",
+    "manufacturer_name": "Petalcraft Cosmetics Ltd",
+    "manufacturer_address": "88 Meadow Lane, Porto, Portugal",
+    "country_of_origin": "Portugal",
+    "production_date": "02/05/2026",
+    "expiry_date": "02/05/2029",
+    "batch_number": "CS0205",
+    "ingredients": "Aqua, sodium laureth sulfate, citrus peel extract, parfum",
+    "warnings": null,
+    "languages": [
+      "en",
+      "ar"
+    ],
+    "key_text_english": "Citrus Burst Shampoo\nNet quantity: 250 ml"
+  },
+  "label:e13baef58cef5d3b2a313dfb6c434953ff08784530bbd85cb8fcdda62ca36803": {
+    "sku": "COS-003",
+    "product_name": "Rose Petal Face Mist",
+    "category": "cosmetics",
+    "net_quantity": "100 ml",
+    "manufacturer_name": "Petalcraft Cosmetics Ltd",
+    "manufacturer_address": "88 Meadow Lane, Porto, Portugal",
+    "country_of_origin": "Portugal",
+    "production_date": "18/09/2026",
+    "expiry_date": "18/09/2028",
+    "batch_number": "RM1809",
+    "ingredients": "Rosa damascena flower water, glycerin",
+    "warnings": "For external use only. Do not spray near eyes.",
+    "languages": [
+      "en",
+      "ar"
+    ],
+    "key_text_english": "Rose Petal Face Mist\nNet quantity: 100 ml\nFor external use only. Do not spray near eyes."
+  },
+  "label:ee6525afa2455a6b243139912a7875b635b20a36616076d0bf639d78295b4e2a": {
+    "sku": "ELEC-001",
+    "product_name": "BreezeMate USB Desk Fan",
+    "category": "electronics",
+    "net_quantity": "1 unit",
+    "manufacturer_name": "Voltaro Devices Co.",
+    "manufacturer_address": "5 Harbour Street, Penang, Malaysia",
+    "country_of_origin": null,
+    "production_date": "03/2026",
+    "expiry_date": null,
+    "batch_number": "BF2603",
+    "ingredients": null,
+    "warnings": "Keep away from water. Do not insert fingers into the blades.",
+    "languages": [
+      "en",
+      "ar"
+    ],
+    "key_text_english": "BreezeMate USB Desk Fan\nNet quantity: 1 unit\nKeep away from water. Do not insert fingers into the blades."
+  },
+  "label:e938a4ec1cec54dc91a8444c44e2aad1b02c9b253c34a3d84d5a43662d5e6add": {
+    "sku": "ELEC-002",
+    "product_name": "PocketCharge 10000 mAh Power Bank",
+    "category": "electronics",
+    "net_quantity": "1 unit",
+    "manufacturer_name": "Voltaro Devices Co.",
+    "manufacturer_address": "5 Harbour Street, Penang, Malaysia",
+    "country_of_origin": "Malaysia",
+    "production_date": "07/2026",
+    "expiry_date": null,
+    "batch_number": "PB2607",
+    "ingredients": null,
+    "warnings": "Do not expose to heat above 45 C. Do not puncture or disassemble.",
+    "languages": [
+      "en",
+      "ar"
+    ],
+    "key_text_english": "PocketCharge 10000 mAh Power Bank\nNet quantity: 1 unit\nDo not expose to heat above 45 C. Do not puncture or disassemble."
+  },
+  "label:05eb52f3fc1ffc36716e5d5ee978fd1ae848174ab505bd6ef0e6f637fe6c3e04": {
+    "sku": "ELEC-003",
+    "product_name": "GlowNest LED Night Light",
+    "category": "electronics",
+    "net_quantity": "1 unit",
+    "manufacturer_name": "Voltaro Devices Co.",
+    "manufacturer_address": null,
+    "country_of_origin": "Malaysia",
+    "production_date": "08/2026",
+    "expiry_date": null,
+    "batch_number": "GN2608",
+    "ingredients": null,
+    "warnings": "Indoor use only. Not a toy - keep away from children.",
+    "languages": [
+      "en"
+    ],
+    "key_text_english": "GlowNest LED Night Light\nNet quantity: 1 unit\nIndoor use only. Not a toy - keep away from children."
+  },
+  "translate:a9071ebb566916cf33209bca6e6188ed3bee8faa1f4cef6fa148815c7acd3a06": "ضوء ليلي LED من GlowNest\nالكمية: وحدة واحدة\nللاستخدام الداخلي فقط. ليس لعبة - يحفظ بعيداً عن متناول الأطفال.",
+  "invoice:21d900206307823406cc85bd29b31e0d8ac212dcce1c936bc7593bbbc31d298d": {
+    "invoice_number": "INV-2026-0417",
+    "supplier": "Meridian Trading FZE (fictional)",
+    "date": "02/12/2026",
+    "currency": "USD",
+    "line_items": [
+      {
+        "sku": "FOOD-001",
+        "description": "Sunvale Date & Almond Bars",
+        "net_quantity": "200 g",
+        "quantity": 120,
+        "unit_price": 4.5,
+        "line_total": 540.0
+      },
+      {
+        "sku": "FOOD-002",
+        "description": "Oasis Wildflower Honey",
+        "net_quantity": "500 g",
+        "quantity": 60,
+        "unit_price": 9.8,
+        "line_total": 588.0
+      },
+      {
+        "sku": "FOOD-003",
+        "description": "Crispy Lentil Chips Sea Salt",
+        "net_quantity": "150 g",
+        "quantity": 200,
+        "unit_price": 2.75,
+        "line_total": 550.0
+      },
+      {
+        "sku": "FOOD-004",
+        "description": "Golden Chamomile Tea",
+        "net_quantity": "250 g",
+        "quantity": 80,
+        "unit_price": 6.2,
+        "line_total": 496.0
+      },
+      {
+        "sku": "COS-001",
+        "description": "Aloe Soft Hand Cream",
+        "net_quantity": "75 ml",
+        "quantity": 150,
+        "unit_price": 5.4,
+        "line_total": 810.0
+      },
+      {
+        "sku": "COS-002",
+        "description": "Citrus Burst Shampoo",
+        "net_quantity": "250 ml",
+        "quantity": 90,
+        "unit_price": 7.1,
+        "line_total": 639.0
+      },
+      {
+        "sku": "COS-003",
+        "description": "Rose Petal Face Mist",
+        "net_quantity": "100 ml",
+        "quantity": 70,
+        "unit_price": 8.9,
+        "line_total": 623.0
+      },
+      {
+        "sku": "ELEC-001",
+        "description": "BreezeMate USB Desk Fan",
+        "net_quantity": "1 unit",
+        "quantity": 40,
+        "unit_price": 11.0,
+        "line_total": 440.0
+      },
+      {
+        "sku": "ELEC-002",
+        "description": "PocketCharge 10000 mAh Power Bank",
+        "net_quantity": "1 unit",
+        "quantity": 50,
+        "unit_price": 18.5,
+        "line_total": 925.0
+      },
+      {
+        "sku": "ELEC-003",
+        "description": "GlowNest LED Night Light",
+        "net_quantity": "1 unit",
+        "quantity": 100,
+        "unit_price": 6.75,
+        "line_total": 675.0
+      },
+      {
+        "sku": "COS-004",
+        "description": "Mint Lip Balm",
+        "net_quantity": "4.5 g",
+        "quantity": 200,
+        "unit_price": 1.9,
+        "line_total": 380.0
+      }
+    ]
+  }
+}

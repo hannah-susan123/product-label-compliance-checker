@@ -1,0 +1,66 @@
+{
+  "labels": {
+    "01_FOOD-001.png": {
+      "sku": "FOOD-001",
+      "expected_issues": []
+    },
+    "02_FOOD-002.png": {
+      "sku": "FOOD-002",
+      "expected_issues": [
+        "expiry_date"
+      ]
+    },
+    "03_FOOD-003.png": {
+      "sku": "FOOD-003",
+      "expected_issues": [
+        "arabic_language"
+      ]
+    },
+    "04_FOOD-004.png": {
+      "sku": "FOOD-004",
+      "expected_issues": []
+    },
+    "05_COS-001.png": {
+      "sku": "COS-001",
+      "expected_issues": [
+        "batch_number"
+      ]
+    },
+    "06_COS-002.png": {
+      "sku": "COS-002",
+      "expected_issues": [
+        "warnings"
+      ]
+    },
+    "07_COS-003.png": {
+      "sku": "COS-003",
+      "expected_issues": []
+    },
+    "08_ELEC-001.png": {
+      "sku": "ELEC-001",
+      "expected_issues": [
+        "country_of_origin"
+      ]
+    },
+    "09_ELEC-002.png": {
+      "sku": "ELEC-002",
+      "expected_issues": []
+    },
+    "10_ELEC-003.png": {
+      "sku": "ELEC-003",
+      "expected_issues": [
+        "arabic_language",
+        "manufacturer_address"
+      ]
+    }
+  },
+  "invoice": {
+    "missing_label": [
+      "COS-004"
+    ],
+    "quantity_mismatch": [
+      "FOOD-004"
+    ],
+    "label_not_on_invoice": []
+  }
+}

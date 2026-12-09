@@ -1,0 +1,60 @@
+# SIMPLIFIED DEMO CHECKLIST - inspired by UAE-style labelling requirements.
+# This is NOT an official standard and must not be used for real compliance decisions.
+name: Simplified UAE-style product labelling checklist (demo)
+version: "0.1-demo"
+rules:
+  - id: product_name
+    field: product_name
+    description: Product name is stated
+    applies_to: [food, cosmetics, electronics]
+    suggestion: Print the product name clearly on the front panel.
+  - id: net_quantity
+    field: net_quantity
+    description: Net quantity (weight, volume or count) is stated
+    applies_to: [food, cosmetics, electronics]
+    suggestion: Add the net quantity with metric units (e.g. "Net Wt. 200 g").
+  - id: manufacturer_name
+    field: manufacturer_name
+    description: Manufacturer name is stated
+    applies_to: [food, cosmetics, electronics]
+    suggestion: Add the manufacturer's legal name.
+  - id: manufacturer_address
+    field: manufacturer_address
+    description: Manufacturer address is stated
+    applies_to: [food, cosmetics, electronics]
+    suggestion: Add the manufacturer's full postal address (street, city, country).
+  - id: country_of_origin
+    field: country_of_origin
+    description: Country of origin is stated
+    applies_to: [food, cosmetics, electronics]
+    suggestion: Add "Country of origin" / "Made in <country>".
+  - id: production_date
+    field: production_date
+    description: Production / manufacturing date is stated
+    applies_to: [food, cosmetics, electronics]
+    suggestion: Add the production date (DD/MM/YYYY).
+  - id: expiry_date
+    field: expiry_date
+    description: Expiry / best-before date is stated
+    applies_to: [food, cosmetics]
+    suggestion: Add the expiry or best-before date (DD/MM/YYYY).
+  - id: batch_number
+    field: batch_number
+    description: Batch or lot number is stated
+    applies_to: [food, cosmetics, electronics]
+    suggestion: Print a batch/lot number so the product can be traced and recalled.
+  - id: ingredients
+    field: ingredients
+    description: Ingredients or composition list is stated
+    applies_to: [food, cosmetics]
+    suggestion: Add the full ingredient/composition list in descending order of weight.
+  - id: warnings
+    field: warnings
+    description: Safety warnings / precautions are stated
+    applies_to: [cosmetics, electronics]
+    suggestion: Add safety warnings (e.g. "For external use only", "Keep away from water").
+  - id: arabic_language
+    language: ar
+    description: Arabic text is present on the label
+    applies_to: [food, cosmetics, electronics]
+    suggestion: Add Arabic text for the key label information (name, quantity, dates, warnings).
