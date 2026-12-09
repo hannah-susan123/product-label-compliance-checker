@@ -31,7 +31,8 @@ labelcheck/
   recommendations.py       Suggestions + draft Arabic translation
   reports.py               Excel / Word / zip
   pipeline.py              Runs the whole flow (also usable from the command line)
-  generate_samples.py      Makes the fictional labels, invoice, answer key and cache
+  generate_samples.py      Makes the fictional labels, invoice and answer key
+scripts/evaluate_gemini.py Runs Gemini online and scores it against the ground truth
 sample_data/               10 label PNGs, invoice.pdf, answer_key.json
 cache/gemini_cache.json    Cached extraction results for offline demo mode
 tests/                     pytest suite
@@ -53,6 +54,8 @@ In the app, keep **"Use built-in sample data"** ticked and mode **offline**, the
 
 Command-line run: `python -m labelcheck.pipeline offline`
 
+Re-measure Gemini accuracy: `python scripts/evaluate_gemini.py` (needs a key; replaces the cache).
+
 ### Using the real Gemini API
 
 1. Copy `.env.example` to `.env` and paste your key (`GEMINI_API_KEY=...`). `.env` is git-ignored.
@@ -70,25 +73,52 @@ missing manufacturer address. The invoice lists all 10 products plus **COS-004 M
 and states **250 g** for Golden Chamomile Tea, whose label says **200 g**. `sample_data/answer_key.json` records the
 expected findings, and the tests check that the tool finds every one of them and nothing else.
 
-## Offline demo mode, stated honestly
+## Offline demo mode
 
-The cache is keyed by a SHA-256 hash of each file. For the shipped sample data, the cached "Gemini" results are
-**seeded from the generator's ground truth** (what a perfect read of each label should return), and the two Arabic
-drafts were written by hand. This lets the demo and tests run with no internet and no key, and it makes them test
-the **rule engine and reporting**, not Gemini's accuracy. Run once in online mode to replace those entries with real
-Gemini output and see how well the model actually reads the labels.
+`cache/gemini_cache.json` holds **real Gemini responses** (model `gemini-3.5-flash-lite`, recorded December 2026)
+for the 10 sample labels, the invoice and the two Arabic draft translations. The cache is keyed by a SHA-256 hash of
+each file, so the offline demo and tests replay genuine AI output with no internet and no key. If you regenerate the
+sample images, the hashes change and you need to run online once again.
+
+## Real Gemini accuracy (sample data)
+
+Measured with `python scripts/evaluate_gemini.py`, which runs Gemini online, compares every extracted field with the
+generator's ground truth (case and punctuation ignored), and saves the details to `sample_data/gemini_evaluation.json`.
+
+| Measure | Result |
+|---|---|
+| Label fields read correctly (13 fields x 10 labels) | **126 / 130 = 96.9%** |
+| Invoice fields read correctly (header + 11 line items) | **69 / 70 = 98.6%** |
+| Planted label problems caught | **8 of 9** (1 missed) |
+| False alarms | **0** |
+| Invoice findings (missing label COS-004, quantity mismatch FOOD-004) | **both caught** |
+
+**What Gemini got wrong:**
+
+1. **Missed problem (serious): ELEC-001 USB Desk Fan.** The label has no country-of-origin line, but Gemini returned
+   `country_of_origin = "Malaysia"`, apparently inferred from the manufacturer address ("Penang, Malaysia"). The rule
+   engine therefore passed it. The prompt already says "never guess", so this is a real hallucination, and it
+   shows why AI output needs a human check. This case is kept as a known failure (`xfail`) in the tests.
+2. **Minor, 3 labels (ELEC-001/002/003):** Gemini included the printed "Warning:" prefix in the warnings text. The
+   content is right; the strict scoring counts it as different. Ignoring this, label accuracy would be 129/130.
+3. **Minor, invoice:** the supplier was read as "Meridian Trading FZE", dropping the "(fictional)" suffix.
+
+The Arabic drafts Gemini wrote for FOOD-003 and ELEC-003 are in the cache and appear in the reports, marked
+"DRAFT - needs human review". They have not been checked by an Arabic speaker. These are results from one run on
+10 clean synthetic labels. They are not a general accuracy figure.
 
 ## Limitations
 
 - The checklist is simplified and only checks whether each item is present; it does not check format, font size,
   placement, allergen rules, nutrition tables, Halal, ECAS/EQM marks or any category-specific technical regulation.
-- Accuracy depends on Gemini; it may misread text or report an item as present when it is not. A human must confirm
+- Accuracy depends on Gemini; it may misread text or report an item as present when it is not (this happened once on the sample data, see above). A human must confirm
   every finding, and the Arabic translation is a draft only.
 - Invoice-to-label matching relies on the SKU printed on the label.
 - Labels are clean synthetic images; real photos (glare, curved packs, multiple panels per product) are harder.
 
 ## Next steps
 
+- Ask Gemini to return the exact text it saw (evidence) for each field and reject values not found verbatim; this would have caught the inferred country of origin.
 - Group several images (front/back panels) into one product.
 - Check field formats (date validity, expiry after production, metric units).
 - Show a confidence score per field and highlight its position on the image.

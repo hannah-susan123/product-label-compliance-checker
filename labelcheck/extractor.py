@@ -75,7 +75,7 @@ class Extractor:
 
     @property
     def model(self) -> str:
-        return os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+        return os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 
     def _gemini_json(self, data: bytes, mime: str, prompt: str, schema) -> dict:
         from google.genai import types

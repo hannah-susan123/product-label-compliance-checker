@@ -16,7 +16,7 @@
       "en",
       "ar"
     ],
-    "key_text_english": "Sunvale Date & Almond Bars\nNet quantity: 200 g"
+    "key_text_english": "Sunvale Date & Almond Bars\n200 g"
   },
   "label:d021f898922f7790e2b39e9f66a98a9a8d0be07e7b65c53ab5d447cc0abca192": {
     "sku": "FOOD-002",
@@ -35,7 +35,7 @@
       "en",
       "ar"
     ],
-    "key_text_english": "Oasis Wildflower Honey\nNet quantity: 500 g\nNot suitable for infants under 12 months"
+    "key_text_english": "Oasis Wildflower Honey\n500 g\nWarning: Not suitable for infants under 12 months"
   },
   "label:75a65a5b1d2eb318850df4330a52af361fcf548340f4f2313d9dfaef7f7b1a4c": {
     "sku": "FOOD-003",
@@ -53,9 +53,8 @@
     "languages": [
       "en"
     ],
-    "key_text_english": "Crispy Lentil Chips Sea Salt\nNet quantity: 150 g"
+    "key_text_english": "Crispy Lentil Chips Sea Salt\n150 g"
   },
-  "translate:ec9354e7fc10773ffa420c1d2e6db41806e108198305ecd5f9112de91c2cb376": "رقائق العدس المقرمشة بملح البحر\nالوزن الصافي: 150 غ",
   "label:76f69d8a8429e316a03ddabe8c9d928fc7369f3d306a2683b7ad833ddcee19a9": {
     "sku": "FOOD-004",
     "product_name": "Golden Chamomile Tea",
@@ -73,7 +72,7 @@
       "en",
       "ar"
     ],
-    "key_text_english": "Golden Chamomile Tea\nNet quantity: 200 g"
+    "key_text_english": "Golden Chamomile Tea\n200 g"
   },
   "label:16f83781f605b2b6cd55c25c7a6421bee4be524cfc5796b513a10512e46c43a0": {
     "sku": "COS-001",
@@ -92,7 +91,7 @@
       "en",
       "ar"
     ],
-    "key_text_english": "Aloe Soft Hand Cream\nNet quantity: 75 ml\nFor external use only. Avoid contact with eyes."
+    "key_text_english": "Aloe Soft Hand Cream\n75 ml\nWarning: For external use only. Avoid contact with eyes."
   },
   "label:f29fd186b74b1acd43e816f110b26fcbc03b8167863cd54c6a893a2e90f2bd9a": {
     "sku": "COS-002",
@@ -111,7 +110,7 @@
       "en",
       "ar"
     ],
-    "key_text_english": "Citrus Burst Shampoo\nNet quantity: 250 ml"
+    "key_text_english": "Citrus Burst Shampoo\n250 ml"
   },
   "label:e13baef58cef5d3b2a313dfb6c434953ff08784530bbd85cb8fcdda62ca36803": {
     "sku": "COS-003",
@@ -130,7 +129,7 @@
       "en",
       "ar"
     ],
-    "key_text_english": "Rose Petal Face Mist\nNet quantity: 100 ml\nFor external use only. Do not spray near eyes."
+    "key_text_english": "Rose Petal Face Mist\n100 ml\nWarning: For external use only. Do not spray near eyes."
   },
   "label:ee6525afa2455a6b243139912a7875b635b20a36616076d0bf639d78295b4e2a": {
     "sku": "ELEC-001",
@@ -139,17 +138,17 @@
     "net_quantity": "1 unit",
     "manufacturer_name": "Voltaro Devices Co.",
     "manufacturer_address": "5 Harbour Street, Penang, Malaysia",
-    "country_of_origin": null,
+    "country_of_origin": "Malaysia",
     "production_date": "03/2026",
     "expiry_date": null,
     "batch_number": "BF2603",
     "ingredients": null,
-    "warnings": "Keep away from water. Do not insert fingers into the blades.",
+    "warnings": "Warning: Keep away from water. Do not insert fingers into the blades.",
     "languages": [
       "en",
       "ar"
     ],
-    "key_text_english": "BreezeMate USB Desk Fan\nNet quantity: 1 unit\nKeep away from water. Do not insert fingers into the blades."
+    "key_text_english": "BreezeMate USB Desk Fan\n1 unit\nWarning: Keep away from water. Do not insert fingers into the blades."
   },
   "label:e938a4ec1cec54dc91a8444c44e2aad1b02c9b253c34a3d84d5a43662d5e6add": {
     "sku": "ELEC-002",
@@ -163,12 +162,12 @@
     "expiry_date": null,
     "batch_number": "PB2607",
     "ingredients": null,
-    "warnings": "Do not expose to heat above 45 C. Do not puncture or disassemble.",
+    "warnings": "Warning: Do not expose to heat above 45 C. Do not puncture or disassemble.",
     "languages": [
       "en",
       "ar"
     ],
-    "key_text_english": "PocketCharge 10000 mAh Power Bank\nNet quantity: 1 unit\nDo not expose to heat above 45 C. Do not puncture or disassemble."
+    "key_text_english": "PocketCharge 10000 mAh Power Bank\n1 unit\nWarning: Do not expose to heat above 45 C. Do not puncture or disassemble."
   },
   "label:05eb52f3fc1ffc36716e5d5ee978fd1ae848174ab505bd6ef0e6f637fe6c3e04": {
     "sku": "ELEC-003",
@@ -182,16 +181,15 @@
     "expiry_date": null,
     "batch_number": "GN2608",
     "ingredients": null,
-    "warnings": "Indoor use only. Not a toy - keep away from children.",
+    "warnings": "Warning: Indoor use only. Not a toy - keep away from children.",
     "languages": [
       "en"
     ],
-    "key_text_english": "GlowNest LED Night Light\nNet quantity: 1 unit\nIndoor use only. Not a toy - keep away from children."
+    "key_text_english": "GlowNest LED Night Light\n1 unit\nWarning: Indoor use only. Not a toy - keep away from children."
   },
-  "translate:a9071ebb566916cf33209bca6e6188ed3bee8faa1f4cef6fa148815c7acd3a06": "ضوء ليلي LED من GlowNest\nالكمية: وحدة واحدة\nللاستخدام الداخلي فقط. ليس لعبة - يحفظ بعيداً عن متناول الأطفال.",
   "invoice:21d900206307823406cc85bd29b31e0d8ac212dcce1c936bc7593bbbc31d298d": {
     "invoice_number": "INV-2026-0417",
-    "supplier": "Meridian Trading FZE (fictional)",
+    "supplier": "Meridian Trading FZE",
     "date": "02/12/2026",
     "currency": "USD",
     "line_items": [
@@ -284,5 +282,7 @@
         "line_total": 380.0
       }
     ]
-  }
+  },
+  "translate:72d3ab7a56122745c71fa8f1342997297aeef1a2891531594aa464ab9cc25c1e": "رقائق العدس المقرمشة بملح البحر\n١٥٠ غرام",
+  "translate:56b2698835274b0c1a5e2f48494614d6e266da49dcc3a4af42308163c2757814": "ضوء ليل LED من جلو نيست\nقطعة واحدة\nتحذير: للاستخدام الداخلي فقط. ليس لعبة - يُحفظ بعيداً عن متناول الأطفال."
 }

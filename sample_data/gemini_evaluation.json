@@ -1,0 +1,183 @@
+{
+  "labels": {
+    "01_FOOD-001.png": {
+      "fields_correct": 13,
+      "fields_total": 13,
+      "wrong_fields": {},
+      "expected_issues": [],
+      "found_issues": [],
+      "missed": [],
+      "false_alarms": [],
+      "draft_translations": []
+    },
+    "02_FOOD-002.png": {
+      "fields_correct": 13,
+      "fields_total": 13,
+      "wrong_fields": {},
+      "expected_issues": [
+        "expiry_date"
+      ],
+      "found_issues": [
+        "expiry_date"
+      ],
+      "missed": [],
+      "false_alarms": [],
+      "draft_translations": []
+    },
+    "03_FOOD-003.png": {
+      "fields_correct": 13,
+      "fields_total": 13,
+      "wrong_fields": {},
+      "expected_issues": [
+        "arabic_language"
+      ],
+      "found_issues": [
+        "arabic_language"
+      ],
+      "missed": [],
+      "false_alarms": [],
+      "draft_translations": [
+        "[DRAFT - needs human review]\nرقائق العدس المقرمشة بملح البحر\n١٥٠ غرام"
+      ]
+    },
+    "04_FOOD-004.png": {
+      "fields_correct": 13,
+      "fields_total": 13,
+      "wrong_fields": {},
+      "expected_issues": [],
+      "found_issues": [],
+      "missed": [],
+      "false_alarms": [],
+      "draft_translations": []
+    },
+    "05_COS-001.png": {
+      "fields_correct": 13,
+      "fields_total": 13,
+      "wrong_fields": {},
+      "expected_issues": [
+        "batch_number"
+      ],
+      "found_issues": [
+        "batch_number"
+      ],
+      "missed": [],
+      "false_alarms": [],
+      "draft_translations": []
+    },
+    "06_COS-002.png": {
+      "fields_correct": 13,
+      "fields_total": 13,
+      "wrong_fields": {},
+      "expected_issues": [
+        "warnings"
+      ],
+      "found_issues": [
+        "warnings"
+      ],
+      "missed": [],
+      "false_alarms": [],
+      "draft_translations": []
+    },
+    "07_COS-003.png": {
+      "fields_correct": 13,
+      "fields_total": 13,
+      "wrong_fields": {},
+      "expected_issues": [],
+      "found_issues": [],
+      "missed": [],
+      "false_alarms": [],
+      "draft_translations": []
+    },
+    "08_ELEC-001.png": {
+      "fields_correct": 11,
+      "fields_total": 13,
+      "wrong_fields": {
+        "country_of_origin": {
+          "expected": null,
+          "gemini": "Malaysia"
+        },
+        "warnings": {
+          "expected": "Keep away from water. Do not insert fingers into the blades.",
+          "gemini": "Warning: Keep away from water. Do not insert fingers into the blades."
+        }
+      },
+      "expected_issues": [
+        "country_of_origin"
+      ],
+      "found_issues": [],
+      "missed": [
+        "country_of_origin"
+      ],
+      "false_alarms": [],
+      "draft_translations": []
+    },
+    "09_ELEC-002.png": {
+      "fields_correct": 12,
+      "fields_total": 13,
+      "wrong_fields": {
+        "warnings": {
+          "expected": "Do not expose to heat above 45 C. Do not puncture or disassemble.",
+          "gemini": "Warning: Do not expose to heat above 45 C. Do not puncture or disassemble."
+        }
+      },
+      "expected_issues": [],
+      "found_issues": [],
+      "missed": [],
+      "false_alarms": [],
+      "draft_translations": []
+    },
+    "10_ELEC-003.png": {
+      "fields_correct": 12,
+      "fields_total": 13,
+      "wrong_fields": {
+        "warnings": {
+          "expected": "Indoor use only. Not a toy - keep away from children.",
+          "gemini": "Warning: Indoor use only. Not a toy - keep away from children."
+        }
+      },
+      "expected_issues": [
+        "arabic_language",
+        "manufacturer_address"
+      ],
+      "found_issues": [
+        "arabic_language",
+        "manufacturer_address"
+      ],
+      "missed": [],
+      "false_alarms": [],
+      "draft_translations": [
+        "[DRAFT - needs human review]\nضوء ليل LED من جلو نيست\nقطعة واحدة\nتحذير: للاستخدام الداخلي فقط. ليس لعبة - يُحفظ بعيداً عن متناول الأطفال."
+      ]
+    }
+  },
+  "summary": {
+    "model": "gemini-3.5-flash-lite",
+    "label_field_accuracy": "126/130 = 96.9%",
+    "invoice_field_accuracy": "69/70 = 98.6%",
+    "missed_planted_problems": 1,
+    "false_alarms": 0,
+    "invoice_findings_expected": {
+      "missing_label": [
+        "COS-004"
+      ],
+      "quantity_mismatch": [
+        "FOOD-004"
+      ],
+      "label_not_on_invoice": []
+    },
+    "invoice_findings_found": {
+      "quantity_mismatch": [
+        "FOOD-004"
+      ],
+      "missing_label": [
+        "COS-004"
+      ]
+    }
+  },
+  "invoice_wrong_fields": {
+    "supplier": {
+      "expected": "Meridian Trading FZE (fictional)",
+      "gemini": "Meridian Trading FZE"
+    }
+  }
+}

@@ -1,4 +1,6 @@
-"""Generate fictional label images, a supplier invoice PDF, an answer key and the offline cache.
+"""Generate fictional label images, a supplier invoice PDF and an answer key.
+
+The offline cache is NOT written here: it holds real Gemini output (see scripts/evaluate_gemini.py).
 
 All brands, companies and addresses are invented. Run:  python -m labelcheck.generate_samples
 """
@@ -12,7 +14,6 @@ from reportlab.lib.styles import getSampleStyleSheet
 from reportlab.platypus import Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
 
 from . import ROOT
-from .extractor import CACHE_PATH, file_key
 
 SAMPLE_DIR = ROOT / "sample_data"
 LABEL_DIR = SAMPLE_DIR / "labels"
@@ -68,11 +69,6 @@ PRODUCTS = [
 ]
 GHOST_ITEM = dict(sku="COS-004", description="Mint Lip Balm", net="4.5 g", qty=200, price=1.90)  # no label
 
-# Hand-written Arabic drafts used as the offline "AI translation" for the two labels without Arabic.
-OFFLINE_TRANSLATIONS = {
-    "FOOD-003": "رقائق العدس المقرمشة بملح البحر\nالوزن الصافي: 150 غ",
-    "ELEC-003": "ضوء ليلي LED من GlowNest\nالكمية: وحدة واحدة\nللاستخدام الداخلي فقط. ليس لعبة - يحفظ بعيداً عن متناول الأطفال.",
-}
 COLORS = {"food": "#F3E9D2", "cosmetics": "#F6E1EA", "electronics": "#DDE8F3"}
 
 
@@ -163,27 +159,18 @@ def make_invoice(path: Path) -> dict:
 
 def main():
     LABEL_DIR.mkdir(parents=True, exist_ok=True)
-    cache, answer = {}, {"labels": {}, "invoice": {}}
+    answer = {"labels": {}, "invoice": {}}
     for i, p in enumerate(PRODUCTS, 1):
         d = label_data(p)
         path = LABEL_DIR / f"{i:02d}_{p['sku']}.png"
         draw_label(d, p, path)
-        cache[file_key("label", path.read_bytes())] = d
         answer["labels"][path.name] = {"sku": p["sku"], "expected_issues": sorted(p["remove"])}
-        if p["sku"] in OFFLINE_TRANSLATIONS:
-            cache[file_key("translate", d["key_text_english"].encode("utf-8"))] = OFFLINE_TRANSLATIONS[p["sku"]]
     inv_path = SAMPLE_DIR / "invoice.pdf"
-    inv = make_invoice(inv_path)
-    cache[file_key("invoice", inv_path.read_bytes())] = inv
+    make_invoice(inv_path)
     answer["invoice"] = {"missing_label": [GHOST_ITEM["sku"]], "quantity_mismatch": ["FOOD-004"], "label_not_on_invoice": []}
     (SAMPLE_DIR / "answer_key.json").write_text(json.dumps(answer, indent=2), encoding="utf-8")
 
-    # Merge so real Gemini responses already cached (from online runs) are kept.
-    existing = json.loads(CACHE_PATH.read_text(encoding="utf-8")) if CACHE_PATH.exists() else {}
-    existing.update(cache)
-    CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
-    CACHE_PATH.write_text(json.dumps(existing, indent=2, ensure_ascii=False), encoding="utf-8")
-    print(f"Wrote {len(PRODUCTS)} labels, invoice.pdf, answer_key.json and {CACHE_PATH.name}")
+    print(f"Wrote {len(PRODUCTS)} labels, invoice.pdf and answer_key.json")
 
 
 if __name__ == "__main__":
